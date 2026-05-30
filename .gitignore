@@ -1,0 +1,50 @@
+/node_modules/
+/vendor/
+
+# Laravel generated files
+/public/hot
+/public/storage
+/storage/*.key
+/storage/debugbar
+/storage/framework/cache/data
+/storage/framework/sessions
+/storage/framework/testing
+/storage/framework/views
+/storage/logs
+
+# Environment
+.env
+.env.*
+
+# IDE / Editor
+/.idea/
+.vscode/
+.phpstorm.meta.php
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Composer
+/vendor/
+
+# Build output
+/public/build/
+/public/mix-manifest.json
+
+# Generated helper files
+_ide_helper.php
+.phpunit.result.cache
+
+# Other local artifacts
+.history/
+__MACOSX/
+
+# Optional project-specific ignore
+important

@@ -1,0 +1,1470 @@
+/* ==========================================
+   PREMIUM DESIGN SYSTEM - ICE CENTER ACADEMY
+   Act as a UI/UX expert to level up the UI
+   ========================================== */
+
+/* Import Premium Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+    --font-primary: 'Plus Jakarta Sans', sans-serif;
+    --font-heading: 'Outfit', sans-serif;
+    
+    /* Premium Dynamic Orange Theme Palette */
+    --primary: #e67e22; /* Premium Solid Orange */
+    --primary-gradient: linear-gradient(135deg, #f97316 0%, #d35400 100%); /* Breathtaking Orange Gradient */
+    --secondary-gradient: linear-gradient(135deg, #e67e22 0%, #d35400 100%);
+    --bg-main: #f8fafc;
+    --bg-card: #ffffff;
+    --text-main: #1e293b;
+    --text-muted: #64748b;
+    --border-color: #e2e8f0;
+    --sidebar-bg: #0f172a;
+    --sidebar-text: #94a3b8;
+    --active-link-bg: rgba(230, 126, 34, 0.12);
+    --active-link-color: #e67e22;
+    
+    /* Shadow system */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+    --shadow-lg: 0 10px 15px -3px rgba(15, 23, 42, 0.08), 0 4px 6px -4px rgba(15, 23, 42, 0.08);
+    --shadow-glow: 0 0 20px rgba(230, 126, 34, 0.2);
+}
+
+/* Global resets for next-level look */
+body {
+    font-family: var(--font-primary) !important;
+    background-color: var(--bg-main) !important;
+    color: var(--text-main) !important;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: -0.01em;
+}
+
+h1, h2, h3, h4, h5, h6, .page-title, .card-title {
+    font-family: var(--font-heading) !important;
+    font-weight: 700 !important;
+    letter-spacing: -0.02em !important;
+}
+
+/* Premium Login Page Design */
+.login-cover {
+    background: radial-gradient(circle at 10% 20%, rgba(99, 102, 241, 0.15) 0%, transparent 40%),
+                radial-gradient(circle at 90% 80%, rgba(245, 158, 11, 0.12) 0%, transparent 40%),
+                #0b0f19 !important;
+    position: relative;
+    overflow: hidden;
+}
+
+.login-cover::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%236366f1' fill-opacity='0.03' fill-rule='evenodd'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm1-61c3.16 0 5.72-2.56 5.72-5.72 0-3.16-2.56-5.72-5.72-5.72-3.16 0-5.72 2.56-5.72 5.72 0 3.16 2.56 5.72 5.72 5.72zm52-17c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM2 2c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3z'/%3E%3C/g%3E%3C/svg%3E");
+    pointer-events: none;
+}
+
+.login-form {
+    width: 100% !important;
+    max-width: 440px !important;
+    background: rgba(15, 23, 42, 0.55) !important;
+    backdrop-filter: blur(24px) !important;
+    -webkit-backdrop-filter: blur(24px) !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    border-radius: 24px !important;
+    padding: 38px 30px !important;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4) !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.login-form:hover {
+    border-color: rgba(99, 102, 241, 0.25) !important;
+    box-shadow: 0 20px 50px rgba(99, 102, 241, 0.1) !important;
+}
+
+.login-form .card {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.login-form h5 {
+    color: #ffffff !important;
+    font-size: 1.5rem !important;
+    font-weight: 700 !important;
+    margin-top: 15px !important;
+}
+
+.login-form .text-muted {
+    color: #94a3b8 !important;
+}
+
+.login-form .form-control {
+    background: rgba(255, 255, 255, 0.05) !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    color: #ffffff !important;
+    border-radius: 12px !important;
+    padding: 14px 18px !important;
+    height: auto !important;
+    font-family: var(--font-primary) !important;
+    font-size: 0.95rem !important;
+    transition: all 0.25s ease !important;
+}
+
+.login-form .form-control::placeholder {
+    color: #4b5563 !important;
+}
+
+.login-form .form-control:focus {
+    background: rgba(255, 255, 255, 0.08) !important;
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.25) !important;
+    outline: none !important;
+}
+
+/* Glassmorphic Checkbox on Login */
+.login-form .form-check-label {
+    color: #cbd5e1 !important;
+    cursor: pointer;
+    font-size: 0.9rem !important;
+}
+
+.login-form a.ml-auto {
+    color: var(--active-link-color) !important;
+    font-weight: 600 !important;
+    font-size: 0.9rem !important;
+    transition: all 0.2s ease !important;
+}
+
+.login-form a.ml-auto:hover {
+    color: #a5b4fc !important;
+    text-decoration: none !important;
+}
+
+.login-form button[type="submit"] {
+    background: var(--primary-gradient) !important;
+    border: none !important;
+    border-radius: 12px !important;
+    font-family: var(--font-heading) !important;
+    font-weight: 700 !important;
+    font-size: 1rem !important;
+    padding: 14px !important;
+    color: #ffffff !important;
+    letter-spacing: 0.02em !important;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3) !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.login-form button[type="submit"]:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 20px rgba(99, 102, 241, 0.45), var(--shadow-glow) !important;
+    background: linear-gradient(135deg, #818cf8 0%, #6366f1 100%) !important;
+}
+
+.login-form button[type="submit"]:active {
+    transform: translateY(0) !important;
+}
+
+/* ==========================================
+   DASHBOARD / INTERIOR PAGE GENERAL OVERRIDES
+   ========================================== */
+
+/* Top Navbar Styling */
+.navbar.navbar-dark {
+    background: var(--sidebar-bg) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+    box-shadow: var(--shadow-sm) !important;
+    padding: 12px 24px !important;
+}
+
+.navbar.navbar-dark h4 {
+    background: linear-gradient(to right, #ffffff, #94a3b8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800 !important;
+    font-size: 1.4rem !important;
+    letter-spacing: -0.03em !important;
+    margin: 0 !important;
+}
+
+.navbar.navbar-dark .navbar-nav-link {
+    color: #e2e8f0 !important;
+    font-weight: 600 !important;
+    transition: all 0.2s ease !important;
+    border-radius: 8px !important;
+}
+
+.navbar.navbar-dark .navbar-nav-link:hover {
+    background: rgba(255, 255, 255, 0.06) !important;
+}
+
+.navbar.navbar-dark .dropdown-user img {
+    border: 2px solid var(--primary) !important;
+    box-shadow: var(--shadow-glow) !important;
+}
+
+/* Modern Rounded Sidebar */
+.sidebar-dark {
+    background-color: var(--sidebar-bg) !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.03) !important;
+}
+
+.sidebar-content {
+    padding: 15px 12px !important;
+}
+
+.nav-sidebar {
+    gap: 4px !important;
+}
+
+.nav-sidebar .nav-item > .nav-link {
+    border-radius: 10px !important;
+    padding: 12px 16px !important;
+    font-weight: 600 !important;
+    color: var(--sidebar-text) !important;
+    font-size: 0.92rem !important;
+    transition: all 0.25s ease !important;
+}
+
+.nav-sidebar .nav-item > .nav-link i {
+    font-size: 1.1rem !important;
+    margin-right: 12px !important;
+    transition: all 0.25s ease !important;
+}
+
+/* Sidebar Links Hover & Active State */
+.nav-sidebar .nav-item > .nav-link:hover {
+    background: rgba(255, 255, 255, 0.04) !important;
+    color: #ffffff !important;
+}
+
+.nav-sidebar .nav-item > .nav-link.active {
+    background: var(--active-link-bg) !important;
+    color: var(--active-link-color) !important;
+    box-shadow: inset 3px 0 0 var(--primary) !important;
+}
+
+.nav-sidebar .nav-item > .nav-link.active i {
+    color: var(--active-link-color) !important;
+}
+
+.nav-sidebar .nav-item-submenu.nav-item-open > .nav-link {
+    background: rgba(255, 255, 255, 0.02) !important;
+    color: #ffffff !important;
+}
+
+/* Dropdown Menu Items in Sidebar */
+.nav-group-sub {
+    background: transparent !important;
+    padding-left: 15px !important;
+}
+
+.nav-group-sub .nav-item .nav-link {
+    padding: 9px 15px !important;
+    font-size: 0.88rem !important;
+    border-radius: 8px !important;
+    opacity: 0.85;
+}
+
+.nav-group-sub .nav-item .nav-link:hover {
+    opacity: 1;
+    color: #ffffff !important;
+}
+
+.nav-group-sub .nav-item .nav-link.active {
+    background: rgba(99, 102, 241, 0.08) !important;
+    color: var(--active-link-color) !important;
+}
+
+/* Premium Dashboard Widgets */
+.card-body.has-bg-image {
+    border-radius: 20px !important;
+    padding: 24px !important;
+    color: #ffffff !important;
+    box-shadow: var(--shadow-lg) !important;
+    border: none !important;
+    overflow: hidden;
+    position: relative;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.card-body.has-bg-image:hover {
+    transform: translateY(-4px) !important;
+    box-shadow: 0 15px 30px rgba(15, 23, 42, 0.15) !important;
+}
+
+.card-body.bg-blue-400 {
+    background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%) !important;
+}
+
+.card-body.bg-danger-400 {
+    background: linear-gradient(135deg, #ef4444 0%, #b91c1c 100%) !important;
+}
+
+.card-body.bg-success-400 {
+    background: linear-gradient(135deg, #10b981 0%, #047857 100%) !important;
+}
+
+.card-body.bg-indigo-400 {
+    background: linear-gradient(135deg, #6366f1 0%, #4338ca 100%) !important;
+}
+
+.card-body.has-bg-image h3 {
+    font-size: 2.2rem !important;
+    font-weight: 800 !important;
+    line-height: 1 !important;
+}
+
+.card-body.has-bg-image span {
+    font-size: 0.8rem !important;
+    font-weight: 700 !important;
+    letter-spacing: 0.05em !important;
+    opacity: 0.9;
+}
+
+.card-body.has-bg-image i {
+    opacity: 0.3 !important;
+    transition: all 0.3s ease !important;
+}
+
+.card-body.has-bg-image:hover i {
+    transform: scale(1.1) rotate(5deg) !important;
+    opacity: 0.45 !important;
+}
+
+/* Interior Pages Content Master Layout */
+.content-wrapper {
+    background-color: var(--bg-main) !important;
+    padding: 24px !important;
+}
+
+/* Custom Page Header styling */
+.page-header-light {
+    background: transparent !important;
+    border-bottom: none !important;
+    margin-bottom: 24px !important;
+    padding: 0 !important;
+}
+
+.page-header-content {
+    padding: 0 !important;
+}
+
+.page-title h4 {
+    font-size: 1.75rem !important;
+    font-weight: 800 !important;
+    color: var(--text-main) !important;
+    display: flex !important;
+    align-items: center !important;
+}
+
+.page-title h4 i {
+    color: var(--primary) !important;
+    margin-right: 12px !important;
+    font-size: 1.8rem !important;
+}
+
+/* Beautiful Premium General Cards */
+.card {
+    background: var(--bg-card) !important;
+    border: 1px solid var(--border-color) !important;
+    border-radius: 16px !important;
+    box-shadow: var(--shadow-md) !important;
+    margin-bottom: 24px !important;
+    transition: box-shadow 0.3s ease, border-color 0.3s ease !important;
+}
+
+.card:hover {
+    box-shadow: var(--shadow-lg) !important;
+    border-color: rgba(99, 102, 241, 0.15) !important;
+}
+
+.card-header {
+    background: transparent !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    padding: 20px 24px !important;
+}
+
+.card-title {
+    font-size: 1.15rem !important;
+    font-weight: 700 !important;
+    color: var(--text-main) !important;
+    margin: 0 !important;
+}
+
+.card-body {
+    padding: 24px !important;
+}
+
+/* Dynamic Forms Controls on Interior Pages */
+.form-group label {
+    font-weight: 600 !important;
+    color: var(--text-main) !important;
+    font-size: 0.9rem !important;
+    margin-bottom: 8px !important;
+}
+
+.form-control:not(.login-form .form-control) {
+    background: #ffffff !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 10px !important;
+    color: var(--text-main) !important;
+    padding: 10px 16px !important;
+    font-size: 0.95rem !important;
+    transition: all 0.2s ease !important;
+}
+
+.form-control:not(.login-form .form-control):focus {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 4px rgba(230, 126, 34, 0.15) !important;
+    outline: none !important;
+}
+
+/* Beautiful Dropdowns & Select elements */
+.select2-container--default .select2-selection--single {
+    border-radius: 10px !important;
+    border-color: #cbd5e1 !important;
+    height: 42px !important;
+    padding: 6px 12px !important;
+    font-family: var(--font-primary) !important;
+}
+
+.select2-container--default .select2-selection--single:focus,
+.select2-container--default.select2-container--focus .select2-selection--single {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 4px rgba(230, 126, 34, 0.15) !important;
+}
+
+/* Modern Datatables / Tables styling */
+.table {
+    border-collapse: separate !important;
+    border-spacing: 0 8px !important;
+    width: 100% !important;
+}
+
+.tablethead th {
+    background-color: var(--bg-main) !important;
+    border: none !important;
+    color: var(--text-muted) !important;
+    font-family: var(--font-heading) !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    font-size: 0.8rem !important;
+    letter-spacing: 0.05em !important;
+    padding: 14px 20px !important;
+}
+
+.table tbody tr {
+    background-color: #ffffff !important;
+    border-radius: 10px !important;
+    box-shadow: var(--shadow-sm) !important;
+    transition: all 0.2s ease !important;
+}
+
+.table tbody tr:hover {
+    background-color: rgba(99, 102, 241, 0.02) !important;
+    transform: scale(1.002) !important;
+    box-shadow: var(--shadow-md) !important;
+}
+
+.table tbody td {
+    padding: 16px 20px !important;
+    border-top: 1px solid var(--border-color) !important;
+    border-bottom: 1px solid var(--border-color) !important;
+    font-size: 0.95rem !important;
+    color: var(--text-main) !important;
+}
+
+.table tbody td:first-child {
+    border-left: 1px solid var(--border-color) !important;
+    border-top-left-radius: 10px !important;
+    border-bottom-left-radius: 10px !important;
+}
+
+.table tbody td:last-child {
+    border-right: 1px solid var(--border-color) !important;
+    border-top-right-radius: 10px !important;
+    border-bottom-right-radius: 10px !important;
+}
+
+/* Beautiful Action Buttons inside Tables/Pages - Master Orange Overrides */
+.btn-primary,
+.btn-primary:focus,
+.btn-primary:active,
+.btn-primary.active,
+.btn-primary:not(:disabled):not(.disabled):active,
+.btn-primary:not(:disabled):not(.disabled).active,
+.show > .btn-primary.dropdown-toggle,
+.show > .btn-primary.dropdown-toggle:focus {
+    background: var(--primary-gradient) !important;
+    background-color: var(--primary) !important;
+    border-color: var(--primary) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-family: var(--font-heading) !important;
+    font-weight: 600 !important;
+    padding: 10px 20px !important;
+    box-shadow: 0 4px 10px rgba(230, 126, 34, 0.2) !important;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.btn-primary:hover,
+.btn-primary:not(:disabled):not(.disabled):hover,
+.show > .btn-primary.dropdown-toggle:hover {
+    background: linear-gradient(135deg, #f97316 0%, #ea580c 100%) !important;
+    background-color: #ea580c !important;
+    border-color: #ea580c !important;
+    color: #ffffff !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 20px rgba(230, 126, 34, 0.4) !important;
+}
+
+.btn-info {
+    background: linear-gradient(135deg, #0ea5e9 0%, #0284c7 100%) !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-family: var(--font-heading) !important;
+    font-weight: 600 !important;
+    box-shadow: 0 4px 10px rgba(14, 165, 233, 0.2) !important;
+    transition: all 0.25s ease !important;
+}
+
+.btn-info:hover {
+    box-shadow: 0 6px 15px rgba(14, 165, 233, 0.35) !important;
+    transform: translateY(-1px) !important;
+}
+
+.btn-danger {
+    background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%) !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-family: var(--font-heading) !important;
+    font-weight: 600 !important;
+    box-shadow: 0 4px 10px rgba(239, 68, 68, 0.2) !important;
+    transition: all 0.25s ease !important;
+}
+
+.btn-danger:hover {
+    box-shadow: 0 6px 15px rgba(239, 68, 68, 0.35) !important;
+    transform: translateY(-1px) !important;
+}
+
+/* SweetAlert & Notification Overrides to look premium */
+.swal-modal {
+    border-radius: 20px !important;
+    font-family: var(--font-primary) !important;
+    padding: 24px !important;
+    border: 1px solid rgba(255, 255, 255, 0.05) !important;
+}
+
+.swal-title {
+    font-family: var(--font-heading) !important;
+    font-weight: 700 !important;
+    color: var(--text-main) !important;
+}
+
+.swal-button {
+    border-radius: 10px !important;
+    padding: 10px 24px !important;
+    font-family: var(--font-heading) !important;
+    font-weight: 600 !important;
+}
+
+/* FullCalendar Modern Premium Overrides */
+.fc-state-default {
+    background: #ffffff !important;
+    border: 1px solid var(--border-color) !important;
+    color: var(--text-main) !important;
+    text-shadow: none !important;
+    box-shadow: var(--shadow-sm) !important;
+    border-radius: 8px !important;
+    font-family: var(--font-heading) !important;
+    font-weight: 600 !important;
+}
+
+.fc-state-active {
+    background: var(--active-link-bg) !important;
+    color: var(--primary) !important;
+    border-color: var(--primary) !important;
+}
+
+.fc-th {
+    background-color: var(--bg-main) !important;
+    padding: 12px !important;
+    font-family: var(--font-heading) !important;
+    font-weight: 700 !important;
+    color: var(--text-muted) !important;
+}
+
+.fc-day-grid-event {
+    border-radius: 6px !important;
+    padding: 4px 8px !important;
+    background-color: var(--active-link-bg) !important;
+    border-left: 3px solid var(--primary) !important;
+    border-top: none !important;
+    border-right: none !important;
+    border-bottom: none !important;
+    color: var(--primary) !important;
+    font-weight: 600 !important;
+}
+
+/* ==========================================================================
+   HIGH-CONTRAST PREMIUM SIDEBAR TEXT OVERRIDES (DARK & LIGHT COMPATIBLE)
+   ========================================================================== */
+
+/* Default Sidebar Item Text - Rich Dark Slate Gray */
+.sidebar .nav-sidebar .nav-item .nav-link,
+.sidebar-light .nav-sidebar .nav-item .nav-link,
+.sidebar-dark .nav-sidebar .nav-item .nav-link {
+    color: #334155 !important;
+    font-weight: 600 !important;
+    font-size: 0.94rem !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* Default Sidebar Item Icons - High Contrast Slate Gray */
+.sidebar .nav-sidebar .nav-item .nav-link i,
+.sidebar-light .nav-sidebar .nav-item .nav-link i,
+.sidebar-dark .nav-sidebar .nav-item .nav-link i {
+    color: #475569 !important;
+    opacity: 0.95 !important;
+    font-size: 1.15rem !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* Item Hover States - Premium Violet Accent & Soft Background */
+.sidebar .nav-sidebar .nav-item .nav-link:hover,
+.sidebar-light .nav-sidebar .nav-item .nav-link:hover,
+.sidebar-dark .nav-sidebar .nav-item .nav-link:hover {
+    color: #4f46e5 !important;
+    background-color: rgba(99, 102, 241, 0.08) !important;
+}
+
+.sidebar .nav-sidebar .nav-item .nav-link:hover i,
+.sidebar-light .nav-sidebar .nav-item .nav-link:hover i,
+.sidebar-dark .nav-sidebar .nav-item .nav-link:hover i {
+    color: #4f46e5 !important;
+    transform: scale(1.08) !important;
+}
+
+/* Submenu Arrow/Indicator styling */
+.nav-sidebar .nav-item-submenu > .nav-link::after {
+    color: #475569 !important;
+    font-weight: bold !important;
+}
+
+.nav-sidebar .nav-item-submenu > .nav-link:hover::after {
+    color: #4f46e5 !important;
+}
+
+/* Active Highlighted State */
+.sidebar .nav-sidebar .nav-item .nav-link.active,
+.sidebar-light .nav-sidebar .nav-item .nav-link.active,
+.sidebar-dark .nav-sidebar .nav-item .nav-link.active {
+    background-color: rgba(99, 102, 241, 0.12) !important;
+    color: #4f46e5 !important;
+    font-weight: 700 !important;
+    box-shadow: inset 4px 0 0 #4f46e5 !important;
+}
+
+.sidebar .nav-sidebar .nav-item .nav-link.active i,
+.sidebar-light .nav-sidebar .nav-item .nav-link.active i,
+.sidebar-dark .nav-sidebar .nav-item .nav-link.active i {
+    color: #4f46e5 !important;
+    opacity: 1 !important;
+}
+
+/* Ensure expanded sidebar items (orange background) have high-contrast crisp white text, spans, icons, and arrows */
+.sidebar-dark .nav-sidebar .nav-item-open > .nav-link,
+.sidebar-dark .nav-sidebar .nav-item-expanded > .nav-link,
+.sidebar .nav-sidebar .nav-item-open > .nav-link,
+.sidebar .nav-sidebar .nav-item-expanded > .nav-link,
+.sidebar-light .nav-sidebar .nav-item-open > .nav-link,
+.sidebar-light .nav-sidebar .nav-item-expanded > .nav-link,
+.nav-sidebar .nav-item-open > .nav-link,
+.nav-sidebar .nav-item-expanded > .nav-link {
+    background-color: #e67e22 !important; /* Forces solid premium orange */
+    color: #ffffff !important;
+}
+
+.sidebar-dark .nav-sidebar .nav-item-open > .nav-link span,
+.sidebar-dark .nav-sidebar .nav-item-expanded > .nav-link span,
+.sidebar .nav-sidebar .nav-item-open > .nav-link span,
+.sidebar .nav-sidebar .nav-item-expanded > .nav-link span,
+.sidebar-light .nav-sidebar .nav-item-open > .nav-link span,
+.sidebar-light .nav-sidebar .nav-item-expanded > .nav-link span,
+.nav-sidebar .nav-item-open > .nav-link span,
+.nav-sidebar .nav-item-expanded > .nav-link span {
+    color: #ffffff !important;
+}
+
+.sidebar-dark .nav-sidebar .nav-item-open > .nav-link i,
+.sidebar-dark .nav-sidebar .nav-item-expanded > .nav-link i,
+.sidebar .nav-sidebar .nav-item-open > .nav-link i,
+.sidebar .nav-sidebar .nav-item-expanded > .nav-link i,
+.sidebar-light .nav-sidebar .nav-item-open > .nav-link i,
+.sidebar-light .nav-sidebar .nav-item-expanded > .nav-link i,
+.nav-sidebar .nav-item-open > .nav-link i,
+.nav-sidebar .nav-item-expanded > .nav-link i {
+    color: #ffffff !important;
+    opacity: 1 !important;
+}
+
+.sidebar-dark .nav-sidebar .nav-item-open > .nav-link::after,
+.sidebar-dark .nav-sidebar .nav-item-expanded > .nav-link::after,
+.sidebar .nav-sidebar .nav-item-open > .nav-link::after,
+.sidebar .nav-sidebar .nav-item-expanded > .nav-link::after,
+.sidebar-light .nav-sidebar .nav-item-open > .nav-link::after,
+.sidebar-light .nav-sidebar .nav-item-expanded > .nav-link::after,
+.nav-sidebar .nav-item-open > .nav-link::after,
+.nav-sidebar .nav-item-expanded > .nav-link::after {
+    color: #ffffff !important;
+}
+
+/* Expanded hover state overrides */
+.sidebar .nav-sidebar .nav-item-open > .nav-link:hover,
+.sidebar-light .nav-sidebar .nav-item-open > .nav-link:hover,
+.sidebar-dark .nav-sidebar .nav-item-open > .nav-link:hover,
+.nav-sidebar .nav-item-open > .nav-link:hover {
+    background-color: #d35400 !important; /* Slightly darker orange on hover */
+    color: #ffffff !important;
+}
+
+.sidebar .nav-sidebar .nav-item-open > .nav-link:hover span,
+.sidebar .nav-sidebar .nav-item-open > .nav-link:hover i,
+.sidebar-light .nav-sidebar .nav-item-open > .nav-link:hover i,
+.sidebar-dark .nav-sidebar .nav-item-open > .nav-link:hover i,
+.nav-sidebar .nav-item-open > .nav-link:hover i {
+    color: #ffffff !important;
+}
+
+/* ==========================================================================
+   PREMIUM SaaS DESIGN SYSTEM - FORMS, SECTIONS, TABS, INPUTS, & BUTTONS
+   ========================================================================== */
+
+/* 1. Card Header & Title Modernization */
+.card-header.header-elements-inline,
+.card-header {
+    background: #ffffff !important;
+    border-bottom: 1.5px solid #f1f5f9 !important;
+    padding: 22px 28px !important;
+}
+
+.card-header .card-title,
+.card-header h5.card-title,
+.card-header h6.card-title {
+    font-size: 1.25rem !important;
+    font-weight: 800 !important;
+    color: #0f172a !important; /* Bold Slate Black */
+    letter-spacing: -0.02em !important;
+}
+
+.card-body {
+    padding: 28px !important;
+}
+
+/* 2. Premium Segmented Control / Capsule Tabs Navigation Overrides (.nav-tabs) */
+.nav-tabs {
+    border-bottom: none !important;
+    display: inline-flex !important;
+    background-color: #f1f5f9 !important; /* Soft Slate Capsule Background */
+    padding: 6px !important;
+    border-radius: 12px !important; /* Premium rounded capsule border */
+    gap: 4px !important;
+    margin-bottom: 30px !important;
+    box-shadow: inset 0 2px 4px rgba(15, 23, 42, 0.04) !important;
+    width: auto !important; /* Auto fit options */
+}
+
+.nav-tabs .nav-item {
+    margin-bottom: 0 !important;
+}
+
+.nav-tabs .nav-item .nav-link {
+    font-family: var(--font-heading) !important;
+    font-weight: 600 !important;
+    font-size: 0.92rem !important;
+    color: #64748b !important; /* Slate Gray Text */
+    border: none !important;
+    border-bottom: none !important;
+    padding: 10px 22px !important;
+    border-radius: 8px !important; /* Rounded inner element */
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    background: transparent !important;
+}
+
+/* Hover State - Soft slide overlay */
+.nav-tabs .nav-item .nav-link:hover {
+    color: #0f172a !important; /* Dark Slate Gray */
+    background-color: rgba(255, 255, 255, 0.55) !important;
+}
+
+/* Active State - Crisp White Card Segment */
+.nav-tabs .nav-item .nav-link.active,
+.nav-tabs .nav-item.show .nav-link {
+    color: var(--primary) !important; /* Rich Indigo active color */
+    background-color: #ffffff !important; /* Elevated solid white card segment */
+    box-shadow: 0 4px 10px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04) !important;
+    font-weight: 700 !important;
+}
+
+/* 3. Form Layout, Labels, & Required Indicators */
+.form-group {
+    margin-bottom: 24px !important;
+}
+
+.form-group label, 
+.col-form-label,
+label.font-weight-semibold {
+    font-family: var(--font-heading) !important;
+    font-weight: 700 !important;
+    color: #334155 !important; /* Bold Slate */
+    font-size: 0.95rem !important;
+    letter-spacing: -0.01em !important;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+/* Elegant red asterisk for required fields */
+.text-danger {
+    color: #ef4444 !important;
+    font-weight: 800 !important;
+    margin-left: 3px !important;
+}
+
+/* 4. Luxury Form Input Fields (Inputs & Select Box) */
+.form-control:not(.login-form .form-control),
+select.form-control:not(.login-form .form-control),
+.select2-selection--single {
+    background: #ffffff !important;
+    border: 1.5px solid #cbd5e1 !important;
+    border-radius: 10px !important;
+    color: #1e293b !important;
+    padding: 11px 18px !important;
+    font-size: 0.95rem !important;
+    font-family: var(--font-primary) !important;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.02) !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    height: auto !important;
+}
+
+.form-control:not(.login-form .form-control):focus,
+.select2-container--default.select2-container--focus .select2-selection--single {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15), 0 4px 6px -1px rgba(99, 102, 241, 0.05) !important;
+    outline: none !important;
+}
+
+.form-control::placeholder {
+    color: #94a3b8 !important;
+    opacity: 1 !important;
+}
+
+/* Custom dropdown icon styles for Select lists */
+select.form-control:not(.login-form .form-control) {
+    appearance: none !important;
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23475569' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'%3E%3C/polyline%3E%3C/svg%3E") !important;
+    background-repeat: no-repeat !important;
+    background-position: right 16px center !important;
+    background-size: 16px !important;
+    padding-right: 42px !important;
+}
+
+/* 5. Luxury Submit / Primary Buttons */
+.btn-primary, 
+button[type="submit"] {
+    background: var(--primary-gradient) !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-family: var(--font-heading) !important;
+    font-weight: 700 !important;
+    font-size: 0.95rem !important;
+    padding: 12px 26px !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.25) !important;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    letter-spacing: 0.01em !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.btn-primary:hover,
+button[type="submit"]:hover {
+    transform: translateY(-2px) !important;
+    box-shadow: 0 8px 20px rgba(99, 102, 241, 0.4) !important;
+    background: linear-gradient(135deg, #818cf8 0%, #6366f1 100%) !important;
+}
+
+.btn-primary:active,
+button[type="submit"]:active {
+    transform: translateY(0) !important;
+}
+
+.btn-primary i,
+button[type="submit"] i {
+    font-size: 1.05rem !important;
+    transition: transform 0.25s ease !important;
+}
+
+.btn-primary:hover i,
+button[type="submit"]:hover i {
+    transform: translate(3px, -1px) !important;
+}
+
+/* ==========================================================================
+   ULTRA-PREMIUM SAAS DATATABLES & EXPORT BUTTONS OVERRIDES
+   ========================================================================== */
+
+/* 1. Elevating the Search & Filter Area */
+.dataTables_filter input {
+    background: #ffffff !important;
+    border: 1.5px solid #cbd5e1 !important;
+    border-radius: 12px !important;
+    padding: 10px 16px 10px 16px !important;
+    font-size: 0.92rem !important;
+    color: #1e293b !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.02) !important;
+}
+
+.dataTables_filter input:focus {
+    border-color: var(--primary) !important;
+    box-shadow: 0 0 0 4px rgba(230, 126, 34, 0.15) !important;
+    outline: none !important;
+}
+
+/* 2. Premium DataTable Action Buttons (Copy, Excel, PDF, Visibility) */
+.dt-button,
+.buttons-html5,
+.buttons-colvis,
+.dt-buttons .btn {
+    background: #ffffff !important;
+    border: 1.5px solid #e2e8f0 !important;
+    border-radius: 10px !important;
+    color: #475569 !important;
+    font-family: var(--font-heading) !important;
+    font-weight: 700 !important;
+    font-size: 0.88rem !important;
+    padding: 8px 18px !important;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: var(--shadow-sm) !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+}
+
+.dt-button:hover,
+.buttons-html5:hover,
+.buttons-colvis:hover,
+.dt-buttons .btn:hover {
+    color: var(--primary) !important;
+    border-color: var(--primary) !important;
+    background-color: rgba(230, 126, 34, 0.04) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(230, 126, 34, 0.08) !important;
+}
+
+/* Specific active/primary action button (like Visibility) */
+.dt-buttons .buttons-colvis,
+.dt-buttons .btn-primary,
+.dt-buttons .btn-info,
+.dt-buttons .buttons-select {
+    background: var(--primary-gradient) !important;
+    border: none !important;
+    color: #ffffff !important;
+    box-shadow: 0 4px 10px rgba(230, 126, 34, 0.18) !important;
+}
+
+.dt-buttons .buttons-colvis:hover,
+.dt-buttons .btn-primary:hover,
+.dt-buttons .btn-info:hover,
+.dt-buttons .buttons-select:hover {
+    background: var(--primary-gradient) !important;
+    color: #ffffff !important;
+    box-shadow: 0 6px 15px rgba(230, 126, 34, 0.3) !important;
+}
+
+/* 3. Elevating Card Header Visual Hierarchy with Luxury Bar */
+.card {
+    border-left: 4px solid var(--primary) !important;
+}
+
+/* ==========================================================================
+   GLOBAL TABLE MODERNIZATION OVERRIDES (SAAS TABLES)
+   ========================================================================== */
+
+/* 4. Luxury Floating Table Rows */
+.table-responsive {
+    border-radius: 16px !important;
+    border: 1px solid #e2e8f0 !important;
+    background: #ffffff !important;
+    overflow: hidden !important;
+    box-shadow: var(--shadow-sm) !important;
+    margin-bottom: 24px !important;
+}
+
+.table {
+    border-collapse: separate !important;
+    border-spacing: 0 8px !important; /* Spacing between rows for floating card blocks */
+    width: 100% !important;
+}
+
+.table thead th {
+    background-color: #f8fafc !important;
+    color: #475569 !important; /* Slate Gray */
+    font-family: var(--font-heading) !important;
+    font-weight: 700 !important;
+    font-size: 0.8rem !important;
+    letter-spacing: 0.06em !important;
+    text-transform: uppercase !important;
+    border-top: none !important;
+    border-bottom: 1.5px solid #e2e8f0 !important;
+    padding: 16px 20px !important;
+}
+
+.table tbody tr {
+    background-color: #ffffff !important;
+    border: 1px solid #f1f5f9 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 4px rgba(15, 23, 42, 0.01) !important;
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.table tbody tr:hover {
+    background-color: #ffffff !important;
+    transform: translateY(-3px) !important;
+    box-shadow: 0 12px 30px rgba(99, 102, 241, 0.10), 0 4px 8px rgba(99, 102, 241, 0.04) !important;
+    border-color: rgba(99, 102, 241, 0.15) !important;
+}
+
+.table tbody td {
+    color: #1e293b !important; /* Slate Black text */
+    font-weight: 600 !important;
+    font-size: 0.94rem !important;
+    border-top: 1px solid #f1f5f9 !important;
+    border-bottom: 1px solid #f1f5f9 !important;
+    padding: 16px 20px !important;
+    vertical-align: middle !important;
+}
+
+/* Beautiful Rounded Ends for Table Row Cards */
+.table tbody tr td:first-child {
+    border-top-left-radius: 12px !important;
+    border-bottom-left-radius: 12px !important;
+    border-left: 1px solid #f1f5f9 !important;
+}
+
+.table tbody tr td:last-child {
+    border-top-right-radius: 12px !important;
+    border-bottom-right-radius: 12px !important;
+    border-right: 1px solid #f1f5f9 !important;
+}
+
+/* Custom rounded action dropdown button inside tables */
+.list-icons-item {
+    background-color: #f1f5f9 !important;
+    border-radius: 8px !important;
+    padding: 6px 12px !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    color: #475569 !important;
+    font-weight: bold !important;
+    transition: all 0.2s ease !important;
+    box-shadow: var(--shadow-sm) !important;
+}
+
+.list-icons-item:hover {
+    background-color: rgba(99, 102, 241, 0.1) !important;
+    color: var(--primary) !important;
+    transform: scale(1.03) !important;
+}
+
+/* Table pagination styling override */
+.dataTables_paginate .paginate_button {
+    border-radius: 8px !important;
+    padding: 8px 14px !important;
+    font-family: var(--font-heading) !important;
+    font-weight: 700 !important;
+    transition: all 0.2s ease !important;
+    border: 1px solid #cbd5e1 !important;
+    background: #ffffff !important;
+    color: #475569 !important;
+}
+
+.dataTables_paginate .paginate_button:hover {
+    border-color: var(--primary) !important;
+    color: var(--primary) !important;
+    background-color: rgba(99, 102, 241, 0.04) !important;
+}
+
+.dataTables_paginate .paginate_button.current,
+.dataTables_paginate .paginate_button.current:hover {
+    background: var(--primary-gradient) !important;
+    color: #ffffff !important;
+    border-color: var(--primary) !important;
+    box-shadow: 0 4px 10px rgba(99, 102, 241, 0.18) !important;
+}
+
+/* ==========================================================================
+   PREMIUM SIDEBAR STRUCTURAL FIXES & COLLAPSED STATE (SIDEBAR-XS)
+   ========================================================================== */
+
+/* 1. Reset card backgrounds and borders specifically inside the sidebar */
+.sidebar .card-sidebar-mobile,
+.sidebar .card,
+.sidebar-content .card {
+    background: transparent !important;
+    border: none !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    margin-bottom: 0 !important;
+    padding: 0 !important;
+}
+
+.sidebar .card-body {
+    padding: 0 !important;
+}
+
+/* 2. Sleek Dark Sidebar Styling Overrides to align with Premium Dark Theme */
+.sidebar-dark {
+    background-color: #0f172a !important; /* Premium Indigo-Navy sidebar */
+}
+
+/* Default links color inside dark sidebar */
+.sidebar-dark .nav-sidebar .nav-item .nav-link {
+    color: #94a3b8 !important; /* Soft premium grey */
+}
+
+.sidebar-dark .nav-sidebar .nav-item .nav-link i {
+    color: #94a3b8 !important;
+}
+
+/* Hover highlights in dark sidebar */
+.sidebar-dark .nav-sidebar .nav-item .nav-link:hover {
+    color: #ffffff !important;
+    background-color: rgba(255, 255, 255, 0.04) !important;
+}
+
+.sidebar-dark .nav-sidebar .nav-item .nav-link:hover i {
+    color: #ffffff !important;
+}
+
+/* Arrow indicators in dark sidebar */
+.sidebar-dark .nav-sidebar .nav-item-submenu > .nav-link::after {
+    color: #94a3b8 !important;
+}
+
+/* 3. Perfecting the Collapsed Sidebar (sidebar-xs) state for perfect alignment */
+.sidebar-xs .sidebar .nav-sidebar > .nav-item-submenu > .nav-link {
+    padding: 12px !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+}
+
+/* Narrow fit active states to center the orange capsule block */
+.sidebar-xs .sidebar .nav-sidebar .nav-item-open > .nav-link,
+.sidebar-xs .sidebar .nav-sidebar .nav-item .nav-link.active,
+.sidebar-xs .sidebar-light .nav-sidebar .nav-item-open > .nav-link,
+.sidebar-xs .sidebar-dark .nav-sidebar .nav-item-open > .nav-link {
+    background-color: #e67e22 !important; /* Keeps the solid active orange */
+    color: #ffffff !important;
+    border-radius: 8px !important;
+    margin: 4px 6px !important; /* Symmetric spacing inside the narrow bar */
+    padding: 10px !important;
+    width: auto !important;
+    display: flex !important;
+    justify-content: center !important;
+    align-items: center !important;
+    box-shadow: 0 4px 10px rgba(230, 126, 34, 0.25) !important;
+}
+
+.sidebar-xs .sidebar .nav-sidebar .nav-item-open > .nav-link i,
+.sidebar-xs .sidebar .nav-sidebar .nav-item .nav-link.active i,
+.sidebar-xs .sidebar-light .nav-sidebar .nav-item-open > .nav-link i,
+.sidebar-xs .sidebar-dark .nav-sidebar .nav-item-open > .nav-link i {
+    margin-right: 0 !important;
+    font-size: 1.25rem !important;
+    color: #ffffff !important;
+    transform: none !important;
+}
+
+/* Force hiding texts and submenu indicators on all items when collapsed */
+.sidebar-xs .sidebar .nav-sidebar .nav-item .nav-link span,
+.sidebar-xs .sidebar .nav-sidebar .nav-item .nav-link::after,
+.sidebar-xs .sidebar-light .nav-sidebar .nav-item .nav-link::after,
+.sidebar-xs .sidebar-dark .nav-sidebar .nav-item .nav-link::after {
+    display: none !important;
+}
+
+/* ==========================================================================
+   GLOBAL PAGES MODERNIZATION OVERRIDES (BADGES, ALERTS, MODALS, UPLOADS)
+   ========================================================================== */
+
+/* 1. Next-Gen Modern SaaS Badges */
+.badge {
+    padding: 6px 12px !important;
+    font-family: var(--font-heading) !important;
+    font-weight: 700 !important;
+    font-size: 0.78rem !important;
+    letter-spacing: 0.02em !important;
+    border-radius: 30px !important; /* Soft pill badge shape */
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 4px !important;
+    text-transform: uppercase !important;
+}
+
+.badge-primary {
+    background-color: rgba(230, 126, 34, 0.12) !important;
+    color: #e67e22 !important;
+    border: 1px solid rgba(230, 126, 34, 0.25) !important;
+}
+
+.badge-success {
+    background-color: rgba(16, 185, 129, 0.12) !important;
+    color: #047857 !important;
+    border: 1px solid rgba(16, 185, 129, 0.25) !important;
+}
+
+.badge-info {
+    background-color: rgba(14, 165, 233, 0.12) !important;
+    color: #0369a1 !important;
+    border: 1px solid rgba(14, 165, 233, 0.25) !important;
+}
+
+.badge-danger, .badge-warning {
+    background-color: rgba(239, 68, 68, 0.12) !important;
+    color: #b91c1c !important;
+    border: 1px solid rgba(239, 68, 68, 0.25) !important;
+}
+
+.badge-secondary, .badge-light {
+    background-color: rgba(100, 116, 139, 0.12) !important;
+    color: #475569 !important;
+    border: 1px solid rgba(100, 116, 139, 0.2) !important;
+}
+
+/* 2. Sleek Modern Glassmorphic Alerts */
+.alert {
+    border-radius: 16px !important;
+    padding: 16px 20px !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+    border: none !important;
+    box-shadow: var(--shadow-md) !important;
+    margin-bottom: 24px !important;
+}
+
+.alert-success {
+    background-color: #ecfdf5 !important;
+    color: #065f46 !important;
+    border-left: 5px solid #10b981 !important;
+}
+
+.alert-danger {
+    background-color: #fef2f2 !important;
+    color: #991b1b !important;
+    border-left: 5px solid #ef4444 !important;
+}
+
+.alert-info {
+    background-color: #f0f9ff !important;
+    color: #075985 !important;
+    border-left: 5px solid #0ea5e9 !important;
+}
+
+.alert-warning {
+    background-color: #fffbeb !important;
+    color: #92400e !important;
+    border-left: 5px solid #f59e0b !important;
+}
+
+/* 3. Luxury Premium Modals */
+.modal-content {
+    border-radius: 24px !important;
+    border: 1px solid rgba(255, 255, 255, 0.08) !important;
+    box-shadow: 0 25px 50px -12px rgba(15, 23, 42, 0.25) !important;
+    overflow: hidden !important;
+    background: #ffffff !important;
+}
+
+.modal-header {
+    background: #f8fafc !important;
+    border-bottom: 1px solid #e2e8f0 !important;
+    padding: 20px 28px !important;
+}
+
+.modal-header .modal-title {
+    font-family: var(--font-heading) !important;
+    font-weight: 800 !important;
+    font-size: 1.3rem !important;
+    color: #0f172a !important;
+}
+
+.modal-body {
+    padding: 28px !important;
+}
+
+.modal-footer {
+    background: #f8fafc !important;
+    border-top: 1px solid #e2e8f0 !important;
+    padding: 16px 28px !important;
+}
+
+/* 4. Elegant Custom File Upload Controls */
+.uniform-uploader, 
+input[type="file"] {
+    background: #f8fafc !important;
+    border: 1.5px dashed #cbd5e1 !important;
+    border-radius: 12px !important;
+    padding: 14px 20px !important;
+    text-align: center !important;
+    cursor: pointer !important;
+    transition: all 0.25s ease !important;
+    width: 100% !important;
+    display: block !important;
+}
+
+.uniform-uploader:hover {
+    border-color: var(--primary) !important;
+    background-color: rgba(99, 102, 241, 0.04) !important;
+}
+
+.action.btn {
+    border-radius: 8px !important;
+    font-family: var(--font-heading) !important;
+    font-weight: 700 !important;
+}
+
+/* 5. Sleek List Group items */
+.list-group-item {
+    border-radius: 12px !important;
+    margin-bottom: 8px !important;
+    border: 1px solid #e2e8f0 !important;
+    padding: 14px 20px !important;
+    background: #ffffff !important;
+    transition: all 0.2s ease !important;
+}
+
+.list-group-item:hover {
+    box-shadow: var(--shadow-sm) !important;
+    border-color: var(--primary) !important;
+    background-color: rgba(99, 102, 241, 0.02) !important;
+}
+
+/* ==========================================================================
+   WIZARD STEPS & FORM ACTIONS ORANGE THEME LOCK
+   ========================================================================== */
+
+/* 1. Step Validation Markers */
+.wizard > .steps .current a,
+.wizard > .steps .current a:hover,
+.wizard > .steps .current a:active {
+    color: var(--primary) !important;
+}
+
+.wizard > .steps .current a .number {
+    border-color: var(--primary) !important;
+    color: #ffffff !important;
+    background-color: var(--primary) !important;
+}
+
+.wizard > .steps .done a,
+.wizard > .steps .done a:hover {
+    color: var(--primary) !important;
+}
+
+.wizard > .steps .done a .number {
+    border-color: var(--primary) !important;
+    color: var(--primary) !important;
+    background-color: rgba(230, 126, 34, 0.1) !important;
+}
+
+/* 2. Wizard Actions (Next, Previous, Submit Buttons) */
+.wizard > .actions a,
+.wizard > .actions a:hover,
+.wizard > .actions a:active {
+    background-color: var(--primary) !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 30px !important;
+    padding: 10px 24px !important;
+    font-weight: 700 !important;
+    transition: all 0.2s ease !important;
+    box-shadow: 0 4px 10px rgba(230, 126, 34, 0.2) !important;
+}
+
+.wizard > .actions a:hover {
+    background-color: #d35400 !important;
+    box-shadow: 0 6px 14px rgba(230, 126, 34, 0.3) !important;
+}
+
+.wizard > .actions a[href="#previous"] {
+    background-color: #f1f5f9 !important;
+    color: #475569 !important;
+    border: 1px solid #cbd5e1 !important;
+    box-shadow: none !important;
+}
+
+.wizard > .actions a[href="#previous"]:hover {
+    background-color: #e2e8f0 !important;
+    color: #0f172a !important;
+}
+
+/* 3. File Input Action "Choose File" Buttons */
+.uploader [class^="action"],
+.uniform-uploader [class^="action"],
+.btn-file,
+.btn-file:hover,
+.btn-file:active,
+.btn-file:focus {
+    background-color: var(--primary) !important;
+    color: #ffffff !important;
+    border-radius: 8px !important;
+    border: none !important;
+    box-shadow: 0 4px 10px rgba(230, 126, 34, 0.2) !important;
+    transition: all 0.2s ease !important;
+}
+
+.uploader [class^="action"]:hover,
+.uniform-uploader [class^="action"]:hover,
+.btn-file:hover {
+    background-color: #d35400 !important;
+    box-shadow: 0 6px 14px rgba(230, 126, 34, 0.3) !important;
+}
+
+/* ==========================================================================
+   SIDEBAR ACTIVE SUB-ITEMS & ACTIVE LINKS ORANGE THEME LOCK
+   ========================================================================== */
+.sidebar-dark .nav-sidebar .nav-item .nav-link.active,
+.sidebar-dark .nav-sidebar .nav-item .nav-link.active:hover,
+.sidebar-dark .nav-sidebar .nav-item .nav-link.active:focus,
+.sidebar-dark .nav-sidebar .nav-item-open > .nav-link,
+.sidebar-dark .nav-sidebar .nav-item-open > .nav-link:hover,
+.sidebar-dark .nav-sidebar .nav-item-open > .nav-link:focus,
+.sidebar-dark .nav-sidebar .nav-link.active,
+.sidebar-dark .nav-sidebar .nav-link.active:hover,
+.sidebar-dark .nav-sidebar .nav-link.active:focus {
+    background-color: var(--primary) !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    box-shadow: 0 4px 10px rgba(230, 126, 34, 0.25) !important;
+}
+
+.sidebar-dark .nav-sidebar .nav-item .nav-link.active i,
+.sidebar-dark .nav-sidebar .nav-item-open > .nav-link i,
+.sidebar-dark .nav-sidebar .nav-link.active i {
+    color: #ffffff !important;
+}
+
+
+
+
